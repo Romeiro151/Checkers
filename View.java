@@ -28,7 +28,6 @@ public class View {
 		board.setTitle("Brancas Jogam");
 		board.addMouseListener(this::Title);
 		model.selectedPiece = null;
-		model.initialBoardPositions();
 	}
 
 	void Title(int line, int col) {
